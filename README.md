@@ -1,0 +1,1 @@
+# Inheritance-based-problem1-in-Python.
